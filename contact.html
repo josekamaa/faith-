@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Kilimo Biashara Agrovet</title>
+    <style>
+        :root {
+            --primary-green: #2A9D8F;
+            --secondary-blue: #264653;
+            --accent-color: #E9C46A;
+            --text-color: #333;
+            --white: #FFFFFF;
+        }
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; color: var(--text-color); }
+        .container { width: 90%; max-width: 1200px; margin: auto; overflow: hidden; padding: 20px 0; }
+        h1, h2 { color: var(--secondary-blue); }
+        a { text-decoration: none; color: var(--primary-green); }
+        header { background: var(--white); color: var(--secondary-blue); padding: 1rem 0; border-bottom: 3px solid var(--primary-green); position: sticky; top: 0; z-index: 1000; }
+        header .container { display: flex; justify-content: space-between; align-items: center; }
+        header #branding h1 { margin: 0; font-size: 1.8rem; color: var(--primary-green); }
+        header nav ul { margin: 0; padding: 0; list-style: none; }
+        header nav ul li { display: inline; margin-left: 20px; }
+        header nav a { color: var(--secondary-blue); font-weight: bold; font-size: 1rem; }
+        header nav a:hover { color: var(--accent-color); }
+        .page-header { background: var(--primary-green); color: var(--white); padding: 40px 0; text-align: center; }
+        .page-header h1 { color: var(--white); }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px; }
+        .contact-info, .contact-form { padding: 20px; }
+        .contact-info h3 { border-bottom: 2px solid var(--primary-green); padding-bottom: 10px; }
+        .contact-info p { font-size: 1.1rem; }
+        .contact-form label { display: block; margin-bottom: 5px; font-weight: bold; }
+        .contact-form input, .contact-form textarea { width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px; }
+        .contact-form button { display: block; width: 100%; background: var(--accent-color); color: var(--secondary-blue); padding: 12px 20px; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; transition: background 0.3s; }
+        .contact-form button:hover { background: #E7B64D; }
+        footer { background: var(--secondary-blue); color: var(--white); text-align: center; padding: 20px 0; margin-top: 40px; }
+        .social-links a { color: var(--white); margin: 0 10px; }
+        @media(max-width: 768px) {
+            header .container { flex-direction: column; }
+            .contact-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div id="branding">
+                <h1><a href="index.html" style="color:var(--primary-green);">Kilimo Biashara Agrovet</a></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#categories">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Get In Touch</h1>
+            <p>We'd love to hear from you. Reach out with any questions or for a quote.</p>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h2>Our Contact Details</h2>
+                <p>Feel free to visit us, call, or email. Our team is ready to assist you.</p>
+                <h3><i class="fas fa-map-marker-alt"></i> Location</h3>
+                <p>123 Agri-Plaza, Farm Road<br>Nairobi, Kenya</p>
+
+                <h3><i class="fas fa-phone"></i> Phone</h3>
+                <p>+254 712 345 678</p>
+
+                <h3><i class="fas fa-envelope"></i> Email</h3>
+                <p>info@kilimobiashara.co.ke</p>
+                
+                <h3><i class="fas fa-clock"></i> Business Hours</h3>
+                <p>Mon - Fri: 8:00 AM - 5:00 PM<br>Saturday: 8:00 AM - 1:00 PM<br>Sunday & Public Holidays: Closed</p>
+            </div>
+            <div class="contact-form">
+                <h2>Send Us a Message</h2>
+                <form action="#" method="POST">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+                    
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                    
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                    
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#">Facebook</a> |
+                <a href="#">Twitter</a> |
+                <a href="#">WhatsApp</a>
+            </div>
+            <p>Copyright &copy; 2025, Kilimo Biashara Agrovet. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

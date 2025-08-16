@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kilimo Biashara Agrovet - Your Partner in Growth</title>
+    <style>
+        /* --- Global Styles --- */
+        :root {
+            --primary-green: #2A9D8F;
+            --secondary-blue: #264653;
+            --accent-color: #E9C46A;
+            --light-bg: #F4A261;
+            --text-color: #333;
+            --white: #FFFFFF;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: #f9f9f9;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        h1, h2, h3 {
+            color: var(--secondary-blue);
+        }
+        
+        a {
+            text-decoration: none;
+            color: var(--primary-green);
+        }
+
+        /* --- Header & Navigation --- */
+        header {
+            background: var(--white);
+            color: var(--secondary-blue);
+            padding: 1rem 0;
+            border-bottom: 3px solid var(--primary-green);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header #branding h1 {
+            margin: 0;
+            font-size: 1.8rem;
+            color: var(--primary-green);
+        }
+
+        header nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        header nav ul li {
+            display: inline;
+            margin-left: 20px;
+        }
+
+        header nav a {
+            color: var(--secondary-blue);
+            font-weight: bold;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+
+        header nav a:hover {
+            color: var(--accent-color);
+        }
+
+        /* --- Hero Section --- */
+        #hero {
+            background: linear-gradient(rgba(38, 70, 83, 0.7), rgba(38, 70, 83, 0.7)), url('https://via.placeholder.com/1500x600.png?text=Lush+Farm') no-repeat center center/cover;
+            color: var(--white);
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        #hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: var(--white);
+        }
+
+        #hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--accent-color);
+            color: var(--secondary-blue);
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin-top: 20px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: var(--light-bg);
+        }
+
+        /* --- Section Styling --- */
+        section {
+            padding: 40px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+        }
+
+        /* --- Product Categories --- */
+        #categories .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .category-card {
+            background: var(--white);
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+            padding: 20px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+
+        .category-card img {
+            width: 100px;
+            height: 100px;
+            margin-bottom: 15px;
+        }
+
+        /* --- Featured Products --- */
+        #featured-products {
+            background: #eef7f6;
+        }
+
+        #featured-products .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            background: var(--white);
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .product-card .info {
+            padding: 20px;
+        }
+
+        .product-card .price {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--primary-green);
+            margin: 10px 0;
+        }
+
+        /* --- Order Section --- */
+        #order {
+            text-align: center;
+            background: var(--secondary-blue);
+            color: var(--white);
+        }
+        #order h2, #order p {
+            color: var(--white);
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: var(--secondary-blue);
+            color: var(--white);
+            text-align: center;
+            padding: 20px 0;
+        }
+        
+        .social-links a {
+            color: var(--white);
+            margin: 0 10px;
+            font-size: 1.5rem;
+        }
+        .social-links a:hover {
+            color: var(--accent-color);
+        }
+
+        /* --- Responsive Design --- */
+        @media(max-width: 768px) {
+            header .container {
+                flex-direction: column;
+            }
+
+            header nav ul {
+                margin-top: 10px;
+            }
+            
+            header nav ul li {
+                margin: 0 10px;
+            }
+            
+            #hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div id="branding">
+                <h1>Kilimo Biashara Agrovet</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#categories">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="/storage/emulated/0/contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <h1>Empowering Farmers, Nurturing Growth</h1>
+        <p>Your one-stop shop for high-quality farm inputs and expert advice to maximize your yields.</p>
+        <a href="#featured-products" class="btn">Shop Now</a>
+    </section>
+
+    <section id="categories" class="container">
+        <h2 class="section-title">Our Product Categories</h2>
+        <div class="grid">
+            <div class="category-card">
+                <img src="https://via.placeholder.com/100x100.png?text=Seeds" alt="Certified Seeds">
+                <h3>Certified Seeds</h3>
+                <p>High-yield, disease-resistant seeds for all your planting needs.</p>
+            </div>
+            <div class="category-card">
+                <img src="https://via.placeholder.com/100x100.png?text=Foliar" alt="Foliars">
+                <h3>Foliars</h3>
+                <p>Boost plant health and productivity with our nutrient-rich foliar sprays.</p>
+            </div>
+            <div class="category-card">
+                <img src="https://via.placeholder.com/100x100.png?text=Insecticide" alt="Insecticides">
+                <h3>Insecticides</h3>
+                <p>Effective solutions to protect your crops from harmful pests.</p>
+            </div>
+            <div class="category-card">
+                <img src="https://via.placeholder.com/100x100.png?text=Fungicide" alt="Fungicides">
+                <h3>Fungicides</h3>
+                <p>Control and prevent fungal diseases to ensure a healthy harvest.</p>
+            </div>
+            <div class="category-card">
+                <img src="https://via.placeholder.com/100x100.png?text=Herbicide" alt="Herbicides">
+                <h3>Herbicides</h3>
+                <p>Manage weeds effectively without harming your primary crops.</p>
+            </div>
+            <div class="category-card">
+                <img src="https://via.placeholder.com/100x100.png?text=Animal" alt="Animal Inputs">
+                <h3>Animal Inputs</h3>
+                <p>Quality feeds, supplements, and health products for your livestock.</p>
+            </div>
+            <div class="category-card">
+                <img src="https://via.placeholder.com/100x100.png?text=Fertilizer" alt="Fertilizers">
+                <h3>Fertilizers</h3>
+                <p>A wide range of fertilizers including CAN, DAP, NPK, Urea, and more.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="featured-products">
+        <div class="container">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="grid">
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/300x200.png?text=DAP+Fertilizer" alt="DAP Fertilizer">
+                    <div class="info">
+                        <h3>DAP Fertilizer</h3>
+                        <p>Ideal for root development at planting stage.</p>
+                        <div class="price">KSh 3,500 / 50kg Bag</div>
+                        <a href="#order" class="btn">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/300x200.png?text=Hybrid+Maize+Seed" alt="Hybrid Maize Seed">
+                    <div class="info">
+                        <h3>Hybrid Maize Seed (H516)</h3>
+                        <p>Drought-tolerant and high-yielding variety.</p>
+                        <div class="price">KSh 250 / 2kg Packet</div>
+                        <a href="#order" class="btn">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/300x200.png?text=Pest+Control+Spray" alt="Insecticide">
+                    <div class="info">
+                        <h3>Alpha-Kill Insecticide</h3>
+                        <p>Broad-spectrum insecticide for various crops.</p>
+                        <div class="price">KSh 1,200 / Litre</div>
+                        <a href="#order" class="btn">Add to Cart</a>
+                    </div>
+                </div>
+                 <div class="product-card">
+                    <img src="https://via.placeholder.com/300x200.png?text=Foliar+Feed" alt="Foliar Feed">
+                    <div class="info">
+                        <h3>Green-Boost Foliar</h3>
+                        <p>Promotes vegetative growth and corrects deficiencies.</p>
+                        <div class="price">KSh 950 / Litre</div>
+                        <a href="#order" class="btn">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="order">
+        <div class="container">
+            <h2 class="section-title">Ready to Order?</h2>
+            <p>Our online shopping cart and checkout system is coming soon!</p>
+            <p>For now, please call us or visit our store to place an order. This section demonstrates where the shopping cart would appear. Full e-commerce functionality requires backend development.</p>
+            <a href="contact.html" class="btn">Contact Us to Order</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#">Facebook</a> |
+                <a href="#">Twitter</a> |
+                <a href="#">WhatsApp</a>
+            </div>
+            <p>Copyright &copy; 2025, Kilimo Biashara Agrovet. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

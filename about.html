@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Kilimo Biashara Agrovet</title>
+    <style>
+        :root {
+            --primary-green: #2A9D8F;
+            --secondary-blue: #264653;
+            --accent-color: #E9C46A;
+            --text-color: #333;
+            --white: #FFFFFF;
+        }
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; color: var(--text-color); }
+        .container { width: 90%; max-width: 1200px; margin: auto; overflow: hidden; padding: 20px 0; }
+        h1, h2 { color: var(--secondary-blue); }
+        a { text-decoration: none; color: var(--primary-green); }
+        header { background: var(--white); color: var(--secondary-blue); padding: 1rem 0; border-bottom: 3px solid var(--primary-green); position: sticky; top: 0; z-index: 1000; }
+        header .container { display: flex; justify-content: space-between; align-items: center; }
+        header #branding h1 { margin: 0; font-size: 1.8rem; color: var(--primary-green); }
+        header nav ul { margin: 0; padding: 0; list-style: none; }
+        header nav ul li { display: inline; margin-left: 20px; }
+        header nav a { color: var(--secondary-blue); font-weight: bold; font-size: 1rem; }
+        header nav a:hover { color: var(--accent-color); }
+        .page-header { background: var(--primary-green); color: var(--white); padding: 40px 0; text-align: center; }
+        .page-header h1 { color: var(--white); }
+        .content { padding: 40px 0; }
+        .content img { max-width: 100%; height: auto; border-radius: 8px; float: left; margin-right: 20px; margin-bottom: 10px; width: 400px; }
+        footer { background: var(--secondary-blue); color: var(--white); text-align: center; padding: 20px 0; margin-top: 40px; }
+        .social-links a { color: var(--white); margin: 0 10px; }
+        @media(max-width: 768px) {
+            header .container { flex-direction: column; }
+            .content img { float: none; display: block; margin: 0 auto 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div id="branding">
+                <h1><a href="index.html" style="color:var(--primary-green);">Kilimo Biashara Agrovet</a></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#categories">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>About Our Company</h1>
+        </div>
+    </div>
+    
+    <section class="content">
+        <div class="container">
+            <img src="https://via.placeholder.com/400x300.png?text=Our+Team" alt="Kilimo Biashara Team">
+            <h2>Our History</h2>
+            <p>Founded in 2010, Kilimo Biashara Agrovet started as a small shop with a big dream: to support local farmers by providing them with access to genuine, high-quality agricultural inputs. Over the years, we have grown alongside our customers, expanding our product range and knowledge base to become a trusted partner in the farming community. We understand the challenges farmers face, and we are committed to providing solutions that are both effective and affordable.</p>
+            
+            <h2>Our Mission</h2>
+            <p>Our mission is to empower farmers to achieve food security and commercial success through the provision of superior farm inputs, innovative solutions, and expert agronomic advice. We believe in sustainable agriculture that nurtures the land for future generations while maximizing the productivity and profitability of today's farmers.</p>
+
+            <h2>Our Vision</h2>
+            <p>To be the leading agrovet and agricultural services provider in the region, recognized for our commitment to quality, integrity, and customer success. We aim to build lasting relationships with our clients, suppliers, and the community, fostering a collaborative environment for agricultural growth.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#">Facebook</a> |
+                <a href="#">Twitter</a> |
+                <a href="#">WhatsApp</a>
+            </div>
+            <p>Copyright &copy; 2025, Kilimo Biashara Agrovet. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
